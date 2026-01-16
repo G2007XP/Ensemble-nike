@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طقم ملابس Nike - صفحة الهبوط</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="e.jpg" alt="شعار Nike">
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" aria-label="فتح القائمة">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <!-- Desktop Navigation -->
+            <nav class="nav">
+                <ul>
+                    <li><a href="#hero">الرئيسية</a></li>
+                    <li><a href="#products">المنتجات</a></li>
+                    <li><a href="#features">المميزات</a></li>
+                    <li><a href="#order">اطلب الآن</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay"></div>
+
+    <!-- Mobile Navigation -->
+    <nav class="nav-mobile">
+        <ul>
+            <li><a href="#hero">الرئيسية</a></li>
+            <li><a href="#products">المنتجات</a></li>
+            <li><a href="#features">المميزات</a></li>
+            <li><a href="#order">اطلب الآن</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>اطقم ملابس Nike الرياضية</h1>
+                <p>جودة عالية وراحة فائقة لأداء أفضل</p>
+                <a href="#order" class="btn btn-primary">اطلب الآن</a>
+            </div>
+            <div class="hero-image">
+                <img src="c.jpg" alt="طقم ملابس">
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2>عرض المنتجات</h2>
+            <div class="product-gallery">
+                <div class="product-item">
+                    <video width="100%" controls>
+                        <source src="a.mp4" type="video/mp4">
+                        المتصفح لا يدعم الفيديو
+                    </video>
+                </div>
+                <div class="product-item">
+                    <img src="c.jpg" alt="صورة الطقم 1">
+                </div>
+                <div class="product-item">
+                    <video width="100%" controls>
+                        <source src="b.mp4" type="video/mp4">
+                        المتصفح لا يدعم الفيديو
+                    </video>
+                </div>
+                <div class="product-item">
+                    <img src="d.jpg" alt="صورة الطقم 2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2>المميزات</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>جودة عالية</h3>
+                    <p>مصنوع من أفضل المواد المتينة والمريحة</p>
+                </div>
+                <div class="feature-card">
+                    <h3>تصميم عصري</h3>
+                    <p>تصميم حديث وأنيق يناسب جميع الأوقات</p>
+                </div>
+                <div class="feature-card">
+                    <h3>ألوان متعددة</h3>
+                    <p>اختر من الألوان المفضلة لديك</p>
+                </div>
+                <div class="feature-card">
+                    <h3>مقاسات متنوعة</h3>
+                    <p>جميع المقاسات متوفرة لتناسب الجميع</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="order">
+        <div class="container">
+            <h2>نموذج الطلب</h2>
+            <form id="orderForm" class="order-form">
+                <!-- Personal Information -->
+                <fieldset>
+                    <legend>البيانات الشخصية</legend>
+                    
+                    <div class="form-group">
+                        <label for="fullName">الاسم الكامل *</label>
+                        <input type="text" id="fullName" name="fullName" required placeholder="أدخل اسمك الكامل">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">رقم الهاتف *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="مثال: 966501234567">
+                    </div>
+                </fieldset>
+
+                <!-- Product Selection -->
+                <fieldset>
+                    <legend>اختيار المنتج</legend>
+                    
+                    <div class="form-group">
+                        <label>اختر اللون *</label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="color" value="أخضر" required>
+                                <span class="color-option green">أخضر</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="color" value="أسود" required>
+                                <span class="color-option black">أسود</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="size">اختر المقاس *</label>
+                        <select id="size" name="size" required>
+                            <option value="">-- اختر المقاس --</option>
+                            <option value="M">M (متوسط)</option>
+                            <option value="L">L (كبير)</option>
+                            <option value="XL">XL (كبير جداً)</option>
+                        </select>
+                    </div>
+                </fieldset>
+
+                <!-- Delivery Address -->
+                <fieldset>
+                    <legend>عنوان التوصيل</legend>
+                    
+                    <div class="form-group">
+                        <label for="city">المدينة *</label>
+                        <input type="text" id="city" name="city" required placeholder="مثال: الرياض">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="district">الحي/المنطقة *</label>
+                        <input type="text" id="district" name="district" required placeholder="مثال: حي النخيل">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="street">الشارع *</label>
+                        <input type="text" id="street" name="street" required placeholder="مثال: شارع الملك عبدالعزيز">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="buildingNumber">رقم المبنى *</label>
+                        <input type="text" id="buildingNumber" name="buildingNumber" required placeholder="مثال: 123">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="additionalDetails">تفاصيل إضافية (اختياري)</label>
+                        <textarea id="additionalDetails" name="additionalDetails" placeholder="مثال: بجانب المسجد، الطابق الثاني" rows="3"></textarea>
+                    </div>
+                </fieldset>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn btn-submit">إرسال الطلب عبر واتساب</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 طقم ملابس Nike. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
